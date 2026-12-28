@@ -9,6 +9,11 @@ globalThis.window = {
 }
 await import(new URL('../client.js', import.meta.url).href)
 const plugin = loaded.factory((name) => name === 'react' ? {} : {})
+test('client dependencies use the current associated-service key syntax', () => {
+  assert.ok(plugin.inject.includes('remote:session'))
+  assert.equal(plugin.inject.includes('remote.session'), false)
+})
+
 const {
   localPeakSchedules,
   formatLocalPeakSchedules,

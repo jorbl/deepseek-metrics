@@ -1,6 +1,6 @@
 {
   "name": "@local/deepseek-metrics",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "description": "DeepSeek task time, pricing period, costs, and a Metrics sidebar page with usage charts and a task cost ranking.",
   "type": "module",
@@ -20,10 +20,10 @@
     "icon.svg"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-rc.1"
   },
   "peerDependencies": {
-    "@deepseek-ai/schemastery": "~3.20.1"
+    "@deepseek-ai/schemastery": "^3.21.0"
   },
   "dsh": {
     "bundle": {

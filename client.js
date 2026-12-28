@@ -2883,7 +2883,7 @@ window.__ModuleLoader__.load({
     }
 
     return {
-      inject: ['slots', 'locale', 'remote', 'remote.session', 'configForms'],
+      inject: ['slots', 'locale', 'remote', 'remote:session', 'configForms'],
       __test: {
         localPeakSchedules,
         formatLocalPeakSchedules,

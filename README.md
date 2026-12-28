@@ -10,7 +10,7 @@ In DeepSeek Harness, open **Plugins → Add plugin**, enter
 https://github.com/jorbl/deepseek-metrics
 ```
 
-then choose **Install** and **Enable now**. The plugin requires a DSH version accepted by its `engines.dsh` declaration (currently `^0.3.0-rc.4`).
+then choose **Install** and **Enable now**. The plugin requires a DSH version accepted by its `engines.dsh` declaration (currently `^0.4.0-rc.1`).
 
 To update an installation from this repository in place, install a URL pinned to a full commit, such as `https://github.com/jorbl/deepseek-metrics#<full-commit-sha>`. An installation from a branch URL has to be removed and reinstalled to pick up newer commits.
 
