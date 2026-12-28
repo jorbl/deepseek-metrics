@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="deepseek-metrics-icon-clock" x1="7" y1="6" x2="29" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69BFFA"/>
+      <stop offset="1" stop-color="#427BDA"/>
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="18" r="10.4" stroke="url(#deepseek-metrics-icon-clock)" stroke-width="2.4"/>
+  <path d="M18 11.6V18l4.4 2.7" stroke="url(#deepseek-metrics-icon-clock)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="18" r="1.7" fill="url(#deepseek-metrics-icon-clock)"/>
+</svg>

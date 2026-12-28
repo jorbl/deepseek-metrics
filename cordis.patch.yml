@@ -1,0 +1,3 @@
+- insert:
+    - id: deepseek-metrics
+      name: '@local/deepseek-metrics'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek metrics",
+    "description": "Adds a compact DeepSeek status control beside token speed and a Metrics page opened from the sidebar below Automation tasks. A plugin option can show or hide that sidebar shortcut. The control shows the current task time, API pricing period, and estimated task and session costs. The page adds daily, weekly, monthly, and chosen-session usage with cost and token charts, cache-hit trends, and a cost-ranked task list with cache-hit and token figures. Costs use published USD list prices at request start time for official and account DeepSeek routes; title generation and web-search helpers are excluded, subagent sessions appear in period totals, and the holiday calendar covers 2026–2027."
+  }
+}
